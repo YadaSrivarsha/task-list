@@ -1,0 +1,126 @@
+*,
+*:before,
+*:after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background: #0F62FE;
+}
+
+#head-text {
+    margin-top: 50px;
+    margin-left: 10px;
+    font-family: sans-serif;
+    color: #0F62FE;
+}
+
+.container {
+    width: 40%;
+    top: 30%;
+    left: 50%;
+    background: white;
+    border-radius: 5px;
+    min-width: 450px;
+    position: absolute;
+    min-height: 100px;
+    transform: translate(-50%, -50%);
+}
+
+#newtask {
+    position: relative;
+    padding: 30px 20px;
+}
+
+#newtask input {
+    width: 75%;
+    height: 45px;
+    padding: 12px;
+    color: #111111;
+    font-weight: 500;
+    border-radius: 5px;
+    font-family: sans-serif;
+    font-size: 15px;
+    border: 2px solid #d1d1d1;
+}
+
+#newtask input:focus {
+    outline: none;
+    border-color: #0561ff;
+}
+
+#newtask button {
+    float: right;
+    font-weight: 500;
+    font-size: 16px;
+    background-color: #0561ff;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+    width: 20%;
+    height: 45px;
+    border-radius: 5px;
+}
+
+.tasks {
+    border-radius: 8px;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 10px 20px 20px;
+    margin-top: 10px;
+}
+
+.tasks.overflow {
+    overflow-y: auto;
+    max-height: 300px;
+}
+
+.tasks::-webkit-scrollbar {
+    width: 10px;
+}
+
+.tasks::-webkit-scrollbar-track {
+    background: #BAE6FF;
+    border-radius: 25px;
+}
+
+.tasks::-webkit-scrollbar-thumb {
+    background: #0D75EC;
+    border-radius: 25px;
+}
+
+.task {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    height: 58px;
+    margin-bottom: 8px;
+    padding: 13px 10px;
+    display: flex;
+}
+
+.delete {
+    padding: 5px;
+    cursor: pointer;
+}
+
+#check-task {
+    margin-right: 10px;
+}
+
+.task label {
+    font-family: sans-serif;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.task label p.checked {
+    text-decoration: line-through;
+    color: gray;
+}
